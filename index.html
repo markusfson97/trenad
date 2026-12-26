@@ -552,7 +552,7 @@
             #priskalkyl .w-7.h-7.shrink-0:has(> .material-symbols-outlined) { display: none; }
         }
     </style>
-<link rel="stylesheet" href="trenad.css?v=925d0e10"/></head>
+<link rel="stylesheet" href="trenad.css?v=fba8bf52"/></head>
 <body class="org"><svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="e-farg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb13d"/><stop offset="1" stop-color="#f39200"/></linearGradient><linearGradient id="e-himmel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8fcdeb"/><stop offset="1" stop-color="#dff1f9"/></linearGradient>
 <pattern id="e-panel" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M1 0v22" stroke="#000" stroke-opacity=".24" stroke-width="2.5"/></pattern>
 <pattern id="e-tegel" width="48" height="30" patternUnits="userSpaceOnUse"><rect width="48" height="30" fill="#d8c9ba"/><rect x="1" y="1" width="45" height="12" fill="#b5633f"/><rect x="-23" y="16" width="45" height="12" fill="#a65636"/><rect x="25" y="16" width="45" height="12" fill="#bd6c47"/></pattern>
@@ -1264,38 +1264,17 @@
                                 </div>
                                 <div id="pk-moments" class="mb-5 space-y-1"></div>
                                 <div class="bg-[#050608] rounded-xl p-5 mb-6 space-y-3 text-base">
-                                    <div class="flex justify-between"><span class="text-gray-400">Prissättning</span><span id="pk-hours" class="text-white text-sm">Kvm-baserat</span></div>
+                                    <div class="flex justify-between"><span class="text-gray-400">Alla priser</span><span id="pk-hours" class="text-white text-sm">Inkl. moms</span></div>
                                     <div class="flex justify-between"><span class="text-gray-400">Arbetskostnad</span><span id="pk-labor" class="text-white font-semibold">0 kr</span></div>
                                     <div class="flex justify-between"><span class="text-gray-400">Materialkostnad</span><span id="pk-material" class="text-white font-semibold">0 kr</span></div>
                                     <div class="flex justify-between pt-3 border-t border-white/10"><span class="text-white font-bold text-lg">Totalt före ROT</span><span id="pk-total" class="text-white font-extrabold text-lg">0 kr</span></div>
-                                    <div id="pk-rot-row" class="flex justify-between text-green-400 text-base"><span id="pk-rot-label" class="font-semibold">ROT-avdrag (30% av arbete inkl. moms)</span><span id="pk-rot-amount" class="font-bold">−0 kr</span></div>
+                                    <div id="pk-rot-row" class="flex justify-between text-green-400 text-base"><span id="pk-rot-label" class="font-semibold">ROT-avdrag (30% av arbetet)</span><span id="pk-rot-amount" class="font-bold">−0 kr</span></div>
                                 </div>
 
-                                <!-- Orange prisruta med tydlig info-text -->
-                                <div class="bg-gradient-to-r from-[#f39200] to-[#e08600] rounded-2xl p-4 text-center mb-6 shadow-[0_4px_20px_rgba(243,146,0,0.3)]">
-                                    <p class="text-white/90 text-xs font-semibold uppercase tracking-wider mb-0.5">Uppskattat pris</p>
-                                    <p id="pk-final" class="text-white font-extrabold text-3xl md:text-4xl mb-1">0 kr</p>
-                                    <p class="text-white/80 text-[11px] font-medium mb-2">inkl. 25% moms</p>
-                                    <div class="mt-2 pt-2 border-t border-white/30">
-                                        <div class="flex items-center justify-center gap-2 mb-1">
-                                            <span class="material-symbols-outlined text-white text-base">info</span>
-                                            <strong class="text-white text-sm uppercase tracking-wider">Observera</strong>
-                                        </div>
-                                        <p class="text-white text-xs md:text-sm leading-snug font-semibold">Detta är en grov uppskattning baserad på genomsnittspriser i Stockholm.</p>
-                                    </div>
-                                </div>
-
-                                <!-- Disclaimer (viktig juridisk text + prisvariation) -->
-                                <div class="bg-yellow-500/10 rounded-2xl p-5 mb-6 border-2 border-yellow-500/30">
-                                    <div class="flex items-center gap-2 mb-3">
-                                        <span class="material-symbols-outlined text-yellow-400 text-2xl">warning</span>
-                                        <strong class="text-yellow-300 text-base uppercase tracking-wider">Viktig information</strong>
-                                    </div>
-                                    <div class="text-yellow-100 text-sm md:text-base leading-relaxed space-y-3">
-                                        <p><strong class="text-yellow-300 font-bold">Detta prisförslag lämnas utan förbindelse.</strong> Bindande avtal uppstår först när vi skickat en orderbekräftelse efter manuell granskning.</p>
-                                        <p><strong class="text-yellow-300 font-bold">Verkligt pris kan variera</strong> beroende på ytans faktiska skick, tillgänglighet, färgval och andra faktorer.</p>
-                                    </div>
-                                </div>
+                                <!-- Prisruta och information, kompakt -->
+                                <div class="pris-kort"><p>Uppskattat pris <span>inkl. 25% moms</span></p><p id="pk-final">0 kr</p></div>
+                                <div class="info-kort"><p><strong><span class="material-symbols-outlined" aria-hidden="true">info</span>Viktig information</strong></p>
+                                <p>Detta är en grov uppskattning baserad på genomsnittspriser i Stockholm. Prisförslaget lämnas utan förbindelse. Bindande avtal uppstår först när vi skickat en orderbekräftelse efter manuell granskning. Verkligt pris kan variera beroende på ytans faktiska skick, tillgänglighet, färgval och andra faktorer.</p></div>
 
                                 <div class="flex gap-3">
                                     <button onclick="pkNext(5)" class="flex-1 bg-white/10 text-white py-4 rounded-xl font-bold hover:bg-white/20 transition-all flex items-center justify-center gap-2"><span class="material-symbols-outlined">arrow_back</span> Tillbaka</button>
@@ -3294,6 +3273,10 @@
         return null;
     }
 
+    // Belopp inkl. moms för visning
+    function pkInkl(n) { return Math.round(n * (1 + PRISREGLER.moms)); }
+    function pkGruppInkl(g) { return g.items.reduce((sum, it) => sum + pkInkl(it.laborCost != null ? it.laborCost : it.cost), 0); }
+
     function pkCalc() {
         // Spara aktuella inputvärden innan vi räknar
         pkSaveInputs();
@@ -3409,7 +3392,7 @@
                 html = '<p class="text-gray-500 text-sm">Inga ytor valda ännu.</p>';
             } else {
                 groups.forEach(g => {
-                    const groupTotal = g.laborOnly;
+                    const groupTotal = pkGruppInkl(g);
                     const canRemoveGroup = g.key !== 'ute';
                     const removeGroupBtn = canRemoveGroup ? `<button type="button" onclick="pkRemoveRoom('${g.key}')" title="Ta bort ${g.label}" aria-label="Ta bort ${g.label}" class="w-7 h-7 rounded-full bg-white/5 hover:bg-red-500/20 border border-white/10 hover:border-red-500/40 text-gray-400 hover:text-red-400 flex items-center justify-center transition-all"><span class="material-symbols-outlined text-sm">close</span></button>` : '';
                     html += `<div class="bg-white/5 rounded-xl p-4 mb-3 border border-white/10">
@@ -3435,7 +3418,7 @@
                                 <span class="w-5 h-5 rounded-full bg-[#f39200]/30 text-[#f39200] flex items-center justify-center text-[10px] font-bold shrink-0">★</span>
                                 <span class="flex-1 text-white font-semibold min-w-0 truncate">${it.label.replace(' (invändigt)','').replace(' (utvändigt)','')} — ${it.qty} ${it.unit}</span>
                                 ${condBadge}
-                                <span class="text-white font-extrabold">${fmt(displayCost)}</span>
+                                <span class="text-white font-extrabold">${fmt(pkInkl(displayCost))}</span>
                                 ${removeSurfBtn}
                             </div>`;
                         } else {
@@ -3443,7 +3426,7 @@
                                 <span class="w-5 h-5 rounded-full bg-[#009fe3]/30 text-[#009fe3] flex items-center justify-center text-[10px] font-bold shrink-0">▰</span>
                                 <span class="flex-1 text-white font-semibold min-w-0 truncate">${it.label.replace(' (invändigt)','').replace(' (utvändigt)','')} — ${it.qty} ${it.unit}</span>
                                 ${condBadge}
-                                <span class="text-white font-extrabold">${fmt(displayCost)}</span>
+                                <span class="text-white font-extrabold">${fmt(pkInkl(displayCost))}</span>
                                 ${removeSurfBtn}
                             </div>`;
                             // Moment nested under the surface (utan enskilda kostnader)
@@ -3464,7 +3447,7 @@
                     html += `<div class="flex items-center gap-2 py-3 px-4 bg-[#009fe3]/10 rounded-lg border border-[#009fe3]/30 text-sm">
                         <span class="material-symbols-outlined text-[#009fe3] text-base">local_shipping</span>
                         <span class="flex-1 text-white font-bold">Etablering, transport & städning</span>
-                        <span class="text-white font-extrabold">${fmt(etablering)}</span>
+                        <span class="text-white font-extrabold">${fmt(laborInclMoms - groups.reduce((sum, g) => sum + pkGruppInkl(g), 0))}</span>
                     </div>`;
                 }
 
@@ -3498,13 +3481,13 @@
 
         // Render totals
         const el = id => document.getElementById(id);
-        if (el('pk-hours')) el('pk-hours').textContent = 'Inkl. i pris';
-        if (el('pk-labor')) el('pk-labor').textContent = fmt(laborCost);
-        if (el('pk-material')) el('pk-material').textContent = fmt(materialCost);
+        if (el('pk-hours')) el('pk-hours').textContent = 'Inkl. moms';
+        if (el('pk-labor')) el('pk-labor').textContent = fmt(laborInclMoms);
+        if (el('pk-material')) el('pk-material').textContent = fmt(total - laborInclMoms);
         if (el('pk-total')) el('pk-total').textContent = fmt(total);
         if (el('pk-rot-amount')) el('pk-rot-amount').textContent = '−' + fmt(rotAmount);
         if (el('pk-rot-row')) el('pk-rot-row').style.display = useRot ? 'flex' : 'none';
-        if (el('pk-rot-label')) el('pk-rot-label').textContent = 'ROT-avdrag (' + Math.round(PRISREGLER.rot * 100) + '% av arbete inkl. moms)';
+        if (el('pk-rot-label')) el('pk-rot-label').textContent = 'ROT-avdrag (' + Math.round(PRISREGLER.rot * 100) + '% av arbetet)';
         if (el('pk-final')) el('pk-final').textContent = fmt(finalPrice);
     }
 
@@ -4097,7 +4080,7 @@
                 const lblBase = (it.label || '').replace(' (invändigt)','').replace(' (utvändigt)','');
                 rows += `<tr>
                     <td style="padding:10px 14px 6px;color:#111827;font-size:13px;font-weight:700;">${lblBase} <span style="color:#6b7280;font-weight:500;font-size:12px;">— ${it.qty} ${it.unit} · ${condLabel(it.cond)}</span></td>
-                    <td style="padding:10px 14px 6px;color:#111827;font-size:13px;font-weight:700;text-align:right;white-space:nowrap;">${fmt(cost)}</td>
+                    <td style="padding:10px 14px 6px;color:#111827;font-size:13px;font-weight:700;text-align:right;white-space:nowrap;">${fmt(pkInkl(cost))}</td>
                 </tr>`;
                 if (it.moments && it.moments.length) {
                     it.moments.forEach(m => {
@@ -4111,7 +4094,7 @@
             bodyRows += `<div style="margin-bottom:14px;border:1px solid #e5e7eb;border-radius:10px;overflow:hidden;background:#ffffff;">
                 <div style="background:#f9fafb;padding:10px 14px;border-bottom:1px solid #e5e7eb;display:flex;justify-content:space-between;">
                     <span style="color:#111827;font-weight:700;font-size:14px;">${roomIcons[g.key] || ''} ${g.label}</span>
-                    <span style="color:#f39200;font-weight:800;font-size:14px;">${fmt(g.laborOnly)}</span>
+                    <span style="color:#f39200;font-weight:800;font-size:14px;">${fmt(pkGruppInkl(g))}</span>
                 </div>
                 <table role="presentation" width="100%" cellpadding="0" cellspacing="0">${rows}</table>
             </div>`;
@@ -4122,7 +4105,7 @@
             <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:8px;background:#eff6ff;border:1px solid #bfdbfe;border-radius:8px;">
                 <tr>
                     <td style="padding:10px 14px;color:#1e3a8a;font-size:13px;font-weight:700;">🚛 Etablering, transport & städning</td>
-                    <td style="padding:10px 14px;color:#1e3a8a;font-size:13px;font-weight:800;text-align:right;white-space:nowrap;">${fmt(etablering)}</td>
+                    <td style="padding:10px 14px;color:#1e3a8a;font-size:13px;font-weight:800;text-align:right;white-space:nowrap;">${fmt(pkInkl(Math.round(totalLaborOnly + etablering)) - groups.reduce((sum, g) => sum + pkGruppInkl(g), 0))}</td>
                 </tr>
             </table>` : '';
         const timeBlock = baseDays > 0 ? `
@@ -4137,6 +4120,7 @@
         const costBreakdown = `
             <div style="background:#111418;border-radius:10px;padding:18px 20px;margin-top:8px;color:#e5e7eb;">
                 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="font-size:13px;">
+                    <tr><td colspan="2" style="padding:0 0 6px;color:#9ca3af;font-size:12px;">Alla belopp är inklusive moms</td></tr>
                     <tr><td style="padding:6px 0;color:#9ca3af;">Arbetskostnad</td><td style="padding:6px 0;color:#ffffff;font-weight:600;text-align:right;">${labor}</td></tr>
                     <tr><td style="padding:6px 0;color:#9ca3af;">Materialkostnad</td><td style="padding:6px 0;color:#ffffff;font-weight:600;text-align:right;">${material}</td></tr>
                     <tr><td style="padding:10px 0 6px;color:#ffffff;font-weight:700;border-top:1px solid #374151;">Totalt före ROT</td><td style="padding:10px 0 6px;color:#ffffff;font-weight:800;text-align:right;border-top:1px solid #374151;">${total}</td></tr>
@@ -4639,5 +4623,5 @@
 <section id="samtycke" aria-labelledby="sam-rubrik" hidden><div class="sam-in"><button type="button" class="sam-stang" data-val="nej" aria-label="Stäng och avvisa allt"><span class="material-symbols-outlined" aria-hidden="true">close</span></button>
 <h2 id="sam-rubrik" tabindex="-1">Denna webbplats använder cookies</h2><p>Nödvändig lagring används för att komma ihåg ditt val. Med ditt samtycke använder vi även Google Maps<span data-stat> och statistik över hur sidan används</span>. Inget används för reklam. <a href="#integritet" onclick="navigateTo('integritet');return false">Integritetspolicy</a></p>
 <div id="sam-detaljer" hidden><label><input type="checkbox" checked disabled/><span><b>Nödvändiga</b>Sparar ditt cookieval i webbläsaren i högst 12 månader. Kan inte stängas av.</span></label><label data-stat><input type="checkbox" id="sam-statistik"/><span><b>Statistik</b>Visar vilka sidor som besöks och hur priskalkylen används. Utan namn och kontaktuppgifter. Levereras av Umami.</span></label><label><input type="checkbox" id="sam-karta"/><span><b>Karta</b>Visar Google Maps på kontaktsidan. Google får din IP-adress och kan spara cookies.</span></label></div>
-<div class="sam-knappar"><button type="button" data-val="nej">Avvisa allt</button><button type="button" id="sam-visa" aria-expanded="false" aria-controls="sam-detaljer">Visa detaljer</button><button type="button" class="sam-ja" data-val="ja">Acceptera alla</button></div></div></section><script src="trenad.js?v=925d0e10"></script></body>
+<div class="sam-knappar"><button type="button" data-val="nej">Avvisa allt</button><button type="button" id="sam-visa" aria-expanded="false" aria-controls="sam-detaljer">Visa detaljer</button><button type="button" class="sam-ja" data-val="ja">Acceptera alla</button></div></div></section><script src="trenad.js?v=fba8bf52"></script></body>
 </html>
