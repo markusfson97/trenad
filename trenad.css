@@ -428,7 +428,7 @@ body:has(#home.active .hd) #mobileStickyCta{display:none!important}
  .he .film::after{background:linear-gradient(rgba(5,6,8,.05),rgba(5,6,8,.5) 38%,rgba(5,6,8,.9) 72%,#050608 98%)}}
 
 /* 7A–7C: finslipning */
-header .logo-large{height:52px!important;width:auto!important}
+header .logo-large{height:72px!important;width:auto!important;margin-block:-10px}
 header button.bg-gradient-to-r{background:var(--o)!important;box-shadow:none!important;border:0!important;border-radius:12px!important;color:#120a00!important;padding:11px 20px!important;font-size:15px!important;transform:none!important}
 header button.bg-gradient-to-r:hover{background:#ffa520!important}
 header .nav-link{font-size:15px}
@@ -495,7 +495,7 @@ body:not(.org) #galleryDesc{font-size:17px!important}body:not(.org) #galleryTags
  .index li button{grid-template-columns:84px minmax(0,1fr);padding:11px 0}.index li img{display:block;width:84px;height:84px;border-radius:10px}.index em{display:none}
 }
 @media(max-width:768px){
- header .logo-large{height:42px!important}header button.bg-gradient-to-r{padding:10px 14px!important}
+ header .logo-large{height:56px!important;margin-block:-7px}header button.bg-gradient-to-r{padding:10px 14px!important}
  .sju .topp{min-height:calc(100svh - 150px)!important}.sju .mtrl .farghus{grid-template-columns:1fr 1fr;width:100%}.sju .mtrl .farghus div{height:92px}
  .sidtopp h1{font-size:34px!important}.sidtopp p{font-size:17px!important;margin-top:8px!important}
  .mosaik{gap:22px 10px}.mosaik li{grid-column:span 3}.mosaik .stor{grid-column:span 6}.mosaik b{font-size:17px;line-height:1.25;margin-top:9px}.mosaik small{font-size:14px;line-height:1.35;display:block}
@@ -567,3 +567,25 @@ body:not(.org) #galleryDesc{font-size:17px!important}body:not(.org) #galleryTags
 @media(min-width:641px){.org #offertDropZone,.org #offertForm>div:nth-child(6){height:80px}}
 .org .kunder h2{font-size:24px!important;color:#fff!important;letter-spacing:-.015em}
 @media(max-width:768px){.org .kunder h2{font-size:20px!important}}
+
+
+/* integritet, samtycke och karta */
+[data-stat][hidden]{display:none!important}
+.integ .smal{max-width:760px}.integ h2{font-size:24px!important;margin:34px 0 8px!important}.integ section p,.integ li{font-size:17px!important;line-height:1.65!important;color:#d5dae1}.integ section p+p{margin-top:10px!important}.integ .sidtopp{margin-bottom:0}
+.integ ul{list-style:disc;padding-left:22px}.integ li{padding:3px 0}.integ li strong{color:#fff}.integ a,.integinfo a,#samtycke a{color:var(--o);text-decoration:underline;text-underline-offset:3px}
+.integ .lankknapp{color:var(--o);text-decoration:underline;text-underline-offset:3px;font:inherit;cursor:pointer}
+.integinfo{font-size:14px!important;color:var(--dov);line-height:1.5!important}.org #offertForm>.integinfo{grid-column:1/-1}
+.fotlank{display:flex;justify-content:center;gap:22px;margin-top:10px;font-size:14px;color:#c3c8cf}.fotlank a,.fotlank button{font:inherit;color:inherit;cursor:pointer;text-decoration:underline;text-underline-offset:3px;padding:6px 0}.fotlank :is(a,button):hover{color:var(--o)}
+.kartval{height:100%;display:grid;align-content:center;justify-items:center;gap:16px;text-align:center;padding:20px 20px 84px;background:#111418}.kartval p{max-width:40ch;color:#cfd4db;font-size:16px}.kartval>div{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.kartval button,.kartval a{padding:11px 20px;border-radius:12px;font-weight:700;font-size:16px;cursor:pointer}.kartval button{background:var(--o);color:#120a00}.kartval a{border:1px solid rgba(255,255,255,.3);color:#fff}
+#samtycke{padding:0!important;position:fixed;z-index:70;inset:auto 0 0;background:#111418;color:#fff;border-top:1px solid rgba(255,255,255,.14);box-shadow:0 -14px 44px rgba(0,0,0,.6);max-height:100dvh;overflow:auto}#samtycke[hidden],#sam-detaljer[hidden]{display:none}
+.sam-in{position:relative;max-width:1280px;margin:auto;padding:22px 24px 24px}#samtycke h2{font-size:21px!important;line-height:1.3!important;font-weight:800;letter-spacing:-.02em;color:#fff;margin:0 48px 4px 0!important;outline:0}
+#samtycke p{font-size:16px!important;line-height:1.55!important;color:#cfd4db;margin:0 48px 0 0!important;max-width:95ch}#samtycke a{color:#f39200;text-decoration:underline;text-underline-offset:3px}
+#samtycke button{cursor:pointer;font:inherit}.sam-stang{position:absolute;right:14px;top:14px;width:44px;height:44px;display:grid;place-items:center;color:#cfd4db;border-radius:12px}.sam-stang:hover{color:#fff;background:rgba(255,255,255,.08)}
+.sam-knappar{display:flex;justify-content:flex-end;gap:10px;margin-top:18px}.sam-knappar button{flex:0 1 200px;min-height:48px;border:1px solid rgba(255,255,255,.3);border-radius:12px;font-weight:700!important;font-size:16px!important;color:#fff;background:transparent}.sam-knappar button:hover{background:rgba(255,255,255,.08)}.sam-knappar button[data-val]{background:#f39200;border-color:#f39200;color:#120a00}.sam-knappar button[data-val]:hover{background:#ffa726}
+#sam-detaljer{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin-top:18px}#sam-detaljer label{display:flex;gap:12px;align-items:flex-start;padding:14px 16px;border:1px solid rgba(255,255,255,.14);border-radius:14px;background:#1a1f26;color:#cfd4db;font-size:15px;line-height:1.5;cursor:pointer}#sam-detaljer b{display:block;font-size:16px;color:#fff}
+#sam-detaljer input{flex:none;width:20px!important;height:20px!important;min-height:0!important;margin-top:2px;accent-color:#f39200}
+#samtycke :focus-visible,.fotlank :focus-visible,.kartval :focus-visible{outline:3px solid var(--b);outline-offset:2px}
+@media(max-width:768px){.sam-in{padding:16px 16px 16px}#samtycke h2{font-size:18px!important}#samtycke p{font-size:15px!important;margin-right:0!important}.sam-stang{right:6px;top:6px}#sam-detaljer{grid-template-columns:minmax(0,1fr);gap:8px}#sam-detaljer label{padding:10px 12px}
+ .sam-knappar{display:grid;grid-template-columns:1fr 1fr;margin-top:14px}#sam-visa{grid-column:1/-1;grid-row:2}}
+.orgnr{white-space:nowrap;margin-left:12px}@media(max-width:640px){.orgnr{display:block;margin:2px 0 0}}
