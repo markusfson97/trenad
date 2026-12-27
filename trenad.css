@@ -681,7 +681,7 @@ body:not(.org) #galleryDesc{font-size:17px!important}body:not(.org) #galleryTags
  .org footer .col-span-2>div{grid-row:1/3;padding:6px!important;margin:0!important;border-radius:10px!important}.org footer .col-span-2 img{height:52px!important}.org footer .col-span-2>p{align-self:end}.org footer .col-span-2>p:last-child{align-self:start}
  .org footer .mt-8{margin-top:14px!important;padding-top:12px!important}.org footer .mt-8 .text-xs{font-size:13px!important}.fotlank{margin-top:2px}.fotlank :is(a,button){min-height:40px}
 
- /* priskalkylen: rubriken krymper efter första steget, knapparna följer med, priset visas först */
+ /* priskalkylen: rubriken krymper efter första steget, knapparna följer med */
  .org #priskalkyl .text-center.mb-10{margin-bottom:12px!important;text-align:left}.org #priskalkyl .text-center.mb-10 p{font-size:16px!important;line-height:1.45!important}
  .org #priskalkyl .text-center.mb-10 br{display:none}.org #priskalkyl .mb-8{margin-bottom:12px!important}.org #priskalkyl[data-steg="1"] .mb-8{margin-top:16px}
  .org #priskalkyl:not([data-steg="1"]) .text-center.mb-10{display:none}.org #priskalkyl:not([data-steg="1"])>section{padding-top:14px!important}
@@ -705,8 +705,8 @@ body:not(.org) #galleryDesc{font-size:17px!important}body:not(.org) #galleryTags
  .org #priskalkyl .pk-step>div>.flex.gap-3:last-child{position:sticky;bottom:0;z-index:6;margin:14px -14px -16px!important;padding:10px 14px calc(10px + env(safe-area-inset-bottom))!important;background:#111418;border-top:1px solid rgba(255,255,255,.12);border-radius:0 0 16px 16px;gap:10px!important}
  .org #priskalkyl .pk-step>div>.flex.gap-3:last-child button{padding:0 8px!important;min-height:50px;font-size:16px!important}.org #priskalkyl .pk-step>div>.flex.gap-3:last-child button:first-child:not(:last-child){flex:0 1 38%}
  /* resultatet */
- .org #pk-step-6>div:first-child{display:flex;flex-direction:column}.org #pk-step-6>div:first-child>*{order:5}.org #pk-step-6>div:first-child>div:first-child{order:0}.org #pk-step-6>div:first-child>.pris-kort{order:1}.org #pk-step-6>div:first-child>.bg-\[\#050608\]{order:2;padding:12px 14px!important;margin-bottom:12px!important}.org #pk-step-6>div:first-child>#pk-moments{order:3}.org #pk-step-6>div:first-child>.info-kort{order:4;margin-bottom:0}
- .org #pk-step-6>div:first-child>.flex:last-child{order:9}.org #pk-step-6 .bg-\[\#050608\].space-y-3>*{margin-top:6px!important;font-size:15px}
+ .org #pk-step-6>div:first-child>.bg-\[\#050608\]{padding:12px 14px!important;margin-bottom:12px!important}.org #pk-step-6>div:first-child>.info-kort{margin-bottom:0}
+ .org #pk-step-6 .bg-\[\#050608\].space-y-3>*{margin-top:6px!important;font-size:15px}
  .org #pk-step-6 h3>.material-symbols-outlined{display:none}.org #pk-add-more-btn{min-height:44px;min-width:44px;justify-content:center;font-size:14px!important}.org #pk-add-more-btn::after{content:"Lägg till"}.org #pk-step-6 h3{white-space:nowrap;font-size:18px!important}
  .org #pk-moments .pl-9{display:inline!important;padding:0!important}.org #pk-moments .pl-9 span{display:inline-block;font-size:13px;line-height:1.5;margin-right:6px}.org #pk-moments>div{padding:12px!important}.org #pk-moments>div>.rounded-lg{margin-block:8px 6px!important}
  .org #pk-moments button{position:relative}.org #pk-moments button::after{content:"";position:absolute;inset:-8px}
