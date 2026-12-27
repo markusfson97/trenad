@@ -294,3 +294,26 @@
     return skal({ intern:true, titel:titel, forhand:[d.finalPrice && esc(d.finalPrice), harTel && esc(d.phone), harAdr && esc(d.address)].filter(Boolean).join(', ') || 'Från hemsidan', hoger:fran + '<br>' + new Date().toLocaleString('sv-SE', { day:'numeric', month:'long', hour:'2-digit', minute:'2-digit' }), inre:inre + bildDel + kalk, fot:'Skickat från formuläret på hemsidan.' });
   };
 })();
+
+
+// Mobilen: menyn stängs när man trycker utanför och kalkylen börjar alltid överst i nästa steg.
+(function () {
+  var smal = matchMedia('(max-width:768px)'), meny = document.getElementById('mobileMenu'), kalkyl = document.getElementById('priskalkyl');
+  var knapp = document.querySelector('header button[onclick="toggleMobileMenu()"].lg\\:hidden'), ikon = knapp.querySelector('span');
+  function menylage() {
+    var o = meny.classList.contains('open'); ikon.textContent = o ? 'close' : 'menu'; knapp.setAttribute('aria-expanded', o); knapp.setAttribute('aria-label', o ? 'Stäng menyn' : 'Öppna menyn');
+    document.documentElement.classList.toggle('meny-oppen', o);
+  }
+  new MutationObserver(menylage).observe(meny, { attributes:true, attributeFilter:['class'] });
+  document.querySelectorAll('.page').forEach(function (p) { new MutationObserver(function () { if (p.classList.contains('active') && smal.matches) scrollTo({ top:0, behavior:'instant' }); }).observe(p, { attributes:true, attributeFilter:['class'] }); });
+  document.addEventListener('click', function (e) { if (meny.classList.contains('open') && !meny.contains(e.target) && !knapp.contains(e.target)) toggleMobileMenu(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && meny.classList.contains('open')) { toggleMobileMenu(); knapp.focus(); } });
+  kalkyl.dataset.steg = 1;
+  var nasta = window.pkNext; window.pkNext = function (steg) {
+    var r = nasta.apply(this, arguments); kalkyl.dataset.steg = steg;
+    if (smal.matches) scrollTo({ top:0, behavior:'instant' });
+    return r;
+  };
+  var om = window.pkReset; window.pkReset = function () { kalkyl.dataset.steg = 1; return om.apply(this, arguments); };
+  menylage();
+})();
